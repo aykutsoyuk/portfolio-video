@@ -75,6 +75,12 @@ const categories: Category[] = [
         videoUrl: "https://drive.google.com/file/d/1XjlFosXjuYuPyN3452K5t6hEznlqA-8B/view?usp=drive_link",
       },
       {
+        title: "Vue Skin",
+        meta: "UGC style ad",
+        thumbnail: "/thumbnails/ad-3.png",
+        videoUrl: "https://drive.google.com/file/d/1EIHX7yfAWBjWHUr4okTrP3qyhpeYjyzr/view?usp=drive_link",
+      },
+      {
         title: "Spinpals",
         meta: "Product film",
         thumbnail: "/thumbnails/ad-2.png",
@@ -84,10 +90,22 @@ const categories: Category[] = [
   },
   {
     id: "ai",
-    name: "AI Generated",
+    name: "AI Generated Ads",
     description: "Stories built with generative tools.",
     aspect: "9:16",
     videos: [
+      {
+        title: "Klevie",
+        meta: "Runway ML / Nano Banana 2",
+        thumbnail: "/thumbnails/ai-3.png",
+        videoUrl: "https://drive.google.com/file/d/1FSRPn3j-lU9fRh71rRSguhqDjYrREmLF/view?usp=sharing",
+      },
+      {
+        title: "Online Therapy",
+        meta: "Runway ML",
+        thumbnail: "/thumbnails/ai-4.png",
+        videoUrl: "https://drive.google.com/file/d/1cTnUr6F47pQzuVyBszD-FRnc4bo37N2I/view?usp=sharing",
+      },
       {
         title: "Mrs. Quilty",
         meta: "ElevenLabs / Nano Banana 2",
@@ -125,6 +143,20 @@ const categories: Category[] = [
         meta: "23K views",
         thumbnail: "/thumbnails/longform-3.png",
         videoUrl: "https://www.youtube.com/watch?v=oY6t0hdL6Qo",
+      },
+    ],
+  },
+  {
+    id: "longform-doc",
+    name: "Long-form Animation Focused",
+    description: "Documentary, crypto.",
+    aspect: "16:9",
+    videos: [
+      {
+        title: "Crypto Insider",
+        meta: "",
+        thumbnail: "/thumbnails/longform-crypto.png",
+        videoUrl: "https://drive.google.com/file/d/1EZ6JqwDfQL09gMH2bX90ERC7SbqpbUnW/view?usp=drive_link",
       },
     ],
   },
